@@ -4,7 +4,7 @@ use std::{
     path::Path,
 };
 
-use bevy_log::info;
+use bevy::log::info;
 use serde::{Deserialize, Serialize};
 
 pub trait ConfigTag {}
